@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tic Tac Toe</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="start-screen">
+    <h1>🎮 Tic Tac Toe</h1>
+    <input type="text" id="player1" placeholder="Player 1 Name (X)">
+    <input type="text" id="player2" placeholder="Player 2 Name (O)"><br>
+    <button class="button" id="start-btn">
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+        <path d="M12.75 6V3.75H11.25V6H9C6.1 6 3.75 8.35 3.75 11.25V17.91C3.75 19.2 4.8 20.25 6.09 20.25C6.71 20.25 7.3 20 7.75 19.56L10.81 16.5H13.19L16.25 19.56C16.69 20 17.29 20.25 17.91 20.25C19.2 20.25 20.25 19.2 20.25 17.91V11.25C20.25 8.35 17.9 6 15 6H12.75ZM6.75 12.75V11.25H8.25V9.75H9.75V11.25H11.25V12.75H9.75V14.25H8.25V12.75H6.75ZM15 10.875C15 11.5 14.5 12 13.875 12C13.25 12 12.75 11.5 12.75 10.875C12.75 10.25 13.25 9.75 13.875 9.75C14.5 9.75 15 10.25 15 10.875ZM16.125 14.25C16.75 14.25 17.25 13.75 17.25 13.125C17.25 12.5 16.75 12 16.125 12C15.5 12 15 12.5 15 13.125C15 13.75 15.5 14.25 16.125 14.25Z"></path>
+      </svg>
+      <span>Play it</span>
+    </button>
+  </div>
+
+  <div id="game-area" style="display: none;">
+    <h2 id="turn-display">Player X's Turn</h2>
+    <div id="board"></div>
+    <h3 id="status"></h3>
+    <button id="restart-btn">Restart</button>
+  </div>
+
+  <div class="wrapper" id="celebrate">
+    <div class="modal">
+      <span class="emoji">🏆</span>
+      <h1 id="celebrate-text">Congratulations!</h1>
+      <div class="close">
+        <a href="#" class="button" onclick="closeCelebrate()">Close</a>
+      </div>
+    </div>
+    <div id="confetti-wrapper"></div>
+  </div>
+
+  <!-- Sound Effects -->
+  <audio id="sound-x" src="click_x.mp3"></audio>
+  <audio id="sound-o" src="click_o.mp3"></audio>
+  <audio id="sound-win" src="victory.mp3"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>

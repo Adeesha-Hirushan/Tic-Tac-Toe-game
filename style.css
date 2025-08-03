@@ -1,0 +1,187 @@
+    :root {
+      --border-color: #D7DBE3;
+      font-family: -apple-system, BlinkMacSystemFont, 'Roboto', 'Open Sans', 'Helvetica Neue', sans-serif;
+      --green: #0CD977;
+      --red: #FF1C1C;
+      --pink: #FF93DE;
+      --purple: #5767ED;
+      --yellow: #FFC61C;
+      --rotation: 0deg;
+    }
+    body {
+      font-family: sans-serif;
+      background: linear-gradient(90deg, #5ae094, #44cfc3, #4b8cc4, #e87bbb);
+      text-align: center;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+    }
+    #start-screen, #game-area {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+    #board {
+      display: grid;
+      grid-template-columns: repeat(3, 100px);
+      gap: 5px;
+      margin: 20px auto;
+    }
+    .cell {
+      width: 100px;
+      height: 100px;
+      font-size: 48px;
+      background: white;
+      border: 2px solid #555;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+    input {
+      padding: 10px;
+      font-size: 16px;
+      width: 200px;
+    }
+    .winner {
+      font-weight: bold;
+      color: green;
+    }
+    .draw {
+      color: rgb(27, 36, 37);
+    }
+    .button {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border-radius: 7px;
+      border: none;
+      background: linear-gradient(to right, #0ba360, #3cba92);
+      color: white;
+      font-family: inherit;
+      font-size: 13px;
+      box-shadow: 0px 14px 56px -11px #0ba360;
+      width: 11em;
+      padding: 0.7em;
+      transition: all 0.4s;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+    .button svg {
+      width: 25px;
+      height: 25px;
+      margin-right: 8px;
+    }
+        .button svg path {
+      fill: white;
+    }
+    .button span {
+      cursor: pointer;
+      display: inline-block;
+      position: relative;
+      transition: 0.4s;
+    }
+    .button span:after {
+      content: '';
+      position: absolute;
+      opacity: 0;
+      top: 0;
+      right: -20px;
+      transition: 0.7s;
+    }
+    .button:hover span {
+      padding-right: 3.80em;
+    }
+    .button:hover span:after {
+      opacity: 1;
+      right: 0;
+    }
+    #restart-btn {
+      padding: 15px 50px;
+      font-size: 18px;
+      outline: none;
+      border: none;
+      border-radius: 10px;
+      transition: 0.5s;
+      background: #1e1e1e;
+      cursor: pointer;
+      color: greenyellow;
+      box-shadow: 0 0 10px #363636, inset 0 0 10px #363636;
+    }
+    #restart-btn:hover {
+      animation: a 0.5s 1 linear;
+    }
+    @keyframes a {
+      0% { transform: scale(0.7, 1.3); }
+      25% { transform: scale(1.3, 0.7); }
+      50% { transform: scale(0.7, 1.3); }
+      75% { transform: scale(1.3, 0.7); }
+      100% { transform: scale(1, 1); }
+    }
+    .wrapper {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100vh;
+      display: none;
+      justify-content: center;
+      align-items: center;
+      z-index: 1000;
+      background-color: rgba(0,0,0,0.3);
+    }
+    .modal {
+      width: 300px;
+      background-color: white;
+      border-radius: 8px;
+      padding: 2rem;
+      box-shadow: 0px 0px 5px rgba(0,0,0,0.2);
+    }
+    .emoji {
+      font-size: 5rem;
+      animation: scaleCup 2s infinite alternate;
+    }
+    @keyframes scaleCup {
+      0% { transform: scale(0.6); }
+      100% { transform: scale(1); }
+    }
+    #confetti-wrapper {
+      overflow: hidden;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100vh;
+      pointer-events: none;
+    }
+    .confetti {
+      position: absolute;
+      width: 1rem;
+      height: 1.5rem;
+      animation: confettiRain 5s infinite;
+    }
+    @keyframes confettiRain {
+      0% { opacity: 1; margin-top: -100vh; margin-left: -200px; }
+      100% { opacity: 1; margin-top: 100vh; margin-left: 200px; }
+    }
+    .close{
+      padding: 16px 65px;
+      font-size: 18px;
+      outline: none;
+      border: none;
+      border-radius: 10px;
+      transition: 0.5s;
+      background: #1e1e1e;
+      cursor: pointer;
+      color: greenyellow;
+      box-shadow: 0 0 10px #363636, inset 0 0 10px #363636;
+    }
+
+
+
+  
